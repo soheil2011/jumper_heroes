@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10152b">
+  <title>Pixel Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <h1>PIXEL QUEST</h1>
+      <div class="controls">
+        <button id="startBtn">START</button>
+        <button id="pauseBtn">PAUSE</button>
+        <button id="soundBtn">SOUND: ON</button>
+        <button id="fullscreenBtn">FULLSCREEN</button>
+      </div>
+    </header>
+
+    <section class="game-shell">
+      <canvas id="game" width="960" height="540" aria-label="Pixel Quest game"></canvas>
+      <div id="overlay" class="overlay">
+        <h2>PIXEL QUEST</h2>
+        <p>Collect coins, defeat enemies and reach the flag!</p>
+        <button id="overlayStart">START GAME</button>
+      </div>
+    </section>
+
+    <div class="touch" aria-label="Touch controls">
+      <button data-key="left">◀</button>
+      <button data-key="jump">▲</button>
+      <button data-key="right">▶</button>
+    </div>
+
+    <p class="hint">Keyboard: A/D or ←/→ to move · W/Space/↑ to jump · P to pause</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
